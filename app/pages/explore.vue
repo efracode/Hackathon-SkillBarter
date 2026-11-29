@@ -117,7 +117,7 @@ function resetFilters() {
       <div class="flex flex-col lg:flex-row lg:items-center gap-2.5">
         <div class="relative flex-1 flex items-center gap-2">
           <div class="relative flex-1">
-            <label for="explore-search" class="sr-only">Cari topik, skill, atau nama mentor</label>
+            <label for="explore-search" class="sr-only">Cari topik, skill, atau nama pengajar</label>
             <UIcon
               name="i-ph-magnifying-glass"
               class="w-4 h-4 text-[#526071] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
